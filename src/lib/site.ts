@@ -17,8 +17,10 @@ export const SITE = {
     subtitle: 'DS-01 y DS-10',
     text:
       'Dando cumplimiento a la normativa vigente dictada por el Minvu, contamos con Entidad Patrocinante para el desarrollo de las viviendas sociales producto de subsidios DS-01, otorgados por el Ministerio de Vivienda.',
-    email: 'contacto@constructorazteca.cl',
-    phone: '+56 9 9746 4297',
+    email: 'contacto@egrchile.cl',
+    phone: '+56 9 5145 7865',
+    email2: 'contacto@constructorazteca.cl',
+    phone2: '+56 9 8746 4297',
   },
 };
 export type Site = typeof SITE;

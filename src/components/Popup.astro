@@ -1,7 +1,9 @@
 ---
 import { SITE } from '../lib/site';
 import Icon from './Icon.astro';
-const wa = `https://wa.me/${SITE.ep.phone.replace(/\D/g, '')}?text=${encodeURIComponent('Hola, quisiera consultar por Entidad Patrocinante (EP) DS-01 / DS-10.')}`;
+const msg = encodeURIComponent('Hola, quisiera consultar por Entidad Patrocinante (EP) DS-01 / DS-10.');
+const wa = `https://wa.me/${SITE.ep.phone.replace(/\D/g, '')}?text=${msg}`;
+const wa2 = `https://wa.me/${SITE.ep.phone2.replace(/\D/g, '')}?text=${msg}`;
 ---
 <div class="pop" id="pop" role="dialog" aria-modal="true" aria-labelledby="pop-title" hidden>
   <div class="pop__backdrop" data-pop-close></div>
@@ -23,8 +25,8 @@ const wa = `https://wa.me/${SITE.ep.phone.replace(/\D/g, '')}?text=${encodeURICo
       <div class="pop__chips"><span>DS-01</span><span>DS-10</span><span>Minvu</span></div>
 
       <ul class="pop__contact">
-        <li><span class="pop__ico"><Icon name="mail" size={18} /></span><div><small>Correo</small><a href={`mailto:${SITE.ep.email}`}>{SITE.ep.email}</a></div></li>
-        <li><span class="pop__ico"><Icon name="whatsapp" size={18} /></span><div><small>WhatsApp</small><a href={wa} target="_blank" rel="noopener">{SITE.ep.phone}</a></div></li>
+        <li><span class="pop__ico"><Icon name="mail" size={18} /></span><div><small>Correo</small><a href={`mailto:${SITE.ep.email}`}>{SITE.ep.email}</a><br /><a href={`mailto:${SITE.ep.email2}`}>{SITE.ep.email2}</a></div></li>
+        <li><span class="pop__ico"><Icon name="whatsapp" size={18} /></span><div><small>WhatsApp</small><a href={wa} target="_blank" rel="noopener">{SITE.ep.phone}</a><br /><a href={wa2} target="_blank" rel="noopener">{SITE.ep.phone2}</a></div></li>
       </ul>
 
       <div class="pop__cta">

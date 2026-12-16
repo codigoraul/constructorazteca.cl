@@ -25,7 +25,7 @@ const img = c.projects[3]?.hero ?? c.about.hero;
       <span class="eyebrow">{SITE.ep.subtitle}</span>
       <h2>{SITE.ep.title}</h2>
       <p>{SITE.ep.text}</p>
-      <p class="ep__c"><a href={`mailto:${SITE.ep.email}`}>{SITE.ep.email}</a> · <a href={`https://wa.me/${SITE.ep.phone.replace(/\D/g, '')}?text=${encodeURIComponent('Hola, quisiera consultar por Entidad Patrocinante (EP) DS-01 / DS-10.')}`} target="_blank" rel="noopener">{SITE.ep.phone}</a></p>
+      <p class="ep__c"><a href={`mailto:${SITE.ep.email}`}>{SITE.ep.email}</a> · <a href={`https://wa.me/${SITE.ep.phone.replace(/\D/g, '')}?text=${encodeURIComponent('Hola, quisiera consultar por Entidad Patrocinante (EP) DS-01 / DS-10.')}`} target="_blank" rel="noopener">{SITE.ep.phone}</a><br /><a href={`mailto:${SITE.ep.email2}`}>{SITE.ep.email2}</a> · <a href={`https://wa.me/${SITE.ep.phone2.replace(/\D/g, '')}?text=${encodeURIComponent('Hola, quisiera consultar por Entidad Patrocinante (EP) DS-01 / DS-10.')}`} target="_blank" rel="noopener">{SITE.ep.phone2}</a></p>
     </div>
   </section>
   <CtaBand />
