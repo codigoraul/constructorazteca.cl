@@ -20,7 +20,7 @@ export const SITE = {
     email: 'contacto@egrchile.cl',
     phone: '+56 9 5145 7865',
     email2: 'contacto@constructorazteca.cl',
-    phone2: '+56 9 8746 4297',
+    phone2: '+56 9 9746 4297',
   },
 };
 export type Site = typeof SITE;
